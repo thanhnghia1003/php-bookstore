@@ -6,6 +6,6 @@
 </head>
 <body>
     <h1>Bookstore</h1>
-    <p>Deploy thành công qua GitHub Actions -> InfinityFree!</p>
+    <p>Dcccccccccccccccccccccccccc!</p>
 </body>
 </html>
