@@ -5,11 +5,7 @@
     <title>Bookstore</title>
 </head>
 <body>
-    <h1>hihi namle</h1>
-    <ul>
-        <li>Lập trình Python cơ bản</li>
-        <li>Docker cho người mới bắt đầu</li>
-        <li>CI/CD với GitHub Actions</li>
-    </ul>
+    <h1>Bookstore</h1>
+    <p>Deploy thành công qua GitHub Actions -> InfinityFree!</p>
 </body>
 </html>
